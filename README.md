@@ -90,3 +90,11 @@ t.model.load_state_dict(torch.load('results/run_B_10d/best.pt', map_location='cp
 
 原始資料來自 [MarineCadastre.gov](https://marinecadastre.gov/ais/)（美國海洋大氣總署 NOAA 與海洋能源管理局 BOEM），檔案：
 <https://coast.noaa.gov/htdata/CMSP/AISDataHandler/2017/AIS_2017_01_Zone15.zip>
+
+**本實驗裁切後的資料**放在 [Release v1.0-data](https://github.com/xian1022/AIS-ACNet-reproduction/releases/tag/v1.0-data)：
+
+| 檔案 | 說明 |
+|---|---|
+| [`houston_2017-01-01_10d.csv.gz`](https://github.com/xian1022/AIS-ACNet-reproduction/releases/download/v1.0-data/houston_2017-01-01_10d.csv.gz) | 86 MB（解壓後 348 MB），5,896,489 筆、1,395 艘船；欄位 `BaseDateTime, MMSI, LAT, LON, SOG, COG` |
+
+解壓後放到 Google Drive 的 `AIS-ACNet/` 資料夾，筆記本會跳過約 2.6 GB 的下載與裁切步驟。時間窗 `.pt` 檔（約 900 MB）沒有上傳，用這份 CSV 跑筆記本第 5 節約 35 秒即可重建。
