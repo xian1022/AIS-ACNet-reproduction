@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 大型資料不放進版本庫（見 README「資料」一節）
+data/
+*.zip
+windows_*.pt
+houston_*.csv
