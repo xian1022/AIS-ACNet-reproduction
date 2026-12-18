@@ -1,5 +1,8 @@
 # AIS-ACNet 小規模復現實驗
 
+姓名：何品賢
+學號：C112181113
+
 這是在 Google Colab 免費 T4 GPU 上，用 10 天的 AIS（船舶自動識別系統）資料，小規模復現 AIS-ACNet 船舶軌跡預測模型的課堂實驗。
 
 - 論文：*Deep Learning Framework for Vessel Trajectory Prediction Using Auxiliary Tasks and Convolutional Networks*（Engineering Applications of Artificial Intelligence, 2024）
